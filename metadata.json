@@ -1,0 +1,5 @@
+{
+  "name": "HarmonyAI",
+  "description": "An interactive music theory explorer featuring AI-powered scale visualizations, a theory tutor chatbot, and generative musical art.",
+  "requestFramePermissions": []
+}
